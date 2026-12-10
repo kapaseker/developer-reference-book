@@ -1,7 +1,6 @@
 [book]
 authors = ["xiepg"]
 language = "en"
-multilingual = false
 src = "src"
 title = "开发者引用指南"
 
