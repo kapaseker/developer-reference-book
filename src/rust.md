@@ -9,6 +9,10 @@
 - [mdBook](https://rust-lang.github.io/mdBook/)
 - [Rust Game](https://arewegameyet.rs/)
 
+##  News
+
+- [This Week in Rust](https://this-week-in-rust.org/)
+
 ## Book
 
 - [圣经](https://beatai.org/rust-course/about-book)
