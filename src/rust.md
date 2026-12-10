@@ -5,16 +5,28 @@
 - [程序设计语言](https://rustwiki.org/zh-CN/book/)
 - [参考手册](https://rustwiki.org/zh-CN/reference/)
 - [标准库](https://rustwiki.org/zh-CN/std/)
-- [圣经](https://course.rs/)
-- [秘典](https://nomicon.purewhite.io/)
-- [杂例](https://doc.rust-lang.org/rust-by-example/index.html)
-- [杂志](https://rustmagazine.org/)
-- [Cookbook](https://rustwiki.org/zh-CN/rust-cookbook/)
 - [The Cargo Book](https://doc.rust-lang.org/cargo/index.html)
-- [Game Devs](https://arewegameyet.rs/)
 - [mdBook](https://rust-lang.github.io/mdBook/)
-- [rustfinity](https://www.rustfinity.com/)
+- [Rust Game](https://arewegameyet.rs/)
+
+## Book
+
+- [圣经](https://beatai.org/rust-course/about-book)
+- [秘典](https://nomicon.purewhite.io/)
+- [Cookbook](https://rustwiki.org/zh-CN/rust-cookbook/)
+- [Rust Root](https://rustroot.cn/)
+- [Rust 七十二变](https://smallswan.github.io/rust-72-changes/)
+
 
 ## UI
-- [GUI Devs](https://areweguiyet.com/)
+
+- [Rust GUI](https://areweguiyet.com/)
 - [EGUI](https://www.egui.rs)
+- [Slint](https://slint.dev/)
+- [Iced](https://iced.rs/)
+- [GPUI](https://gpui.rs/)
+
+## Learning
+
+- [Rustfinity](https://www.rustfinity.com/)
+- [Rust By Example](https://doc.rust-lang.org/rust-by-example/index.html)
